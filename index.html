@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinícius | Full-Stack Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">Vinícius<span>.dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato" class="btn-cta">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-layout reveal">
+            <div class="hero-left">
+                <span class="subtitle">Disponível para novos projetos</span>
+                <h1>Vinícius de Santana Rodrigues</h1>
+                <p>Desenvolvedor <strong>Full-Stack</strong> especializado em Java, Spring Boot e Angular. Criando
+                    soluções escaláveis com Docker e WordPress.</p>
+
+                <div class="hero-btns">
+                    <a href="https://www.linkedin.com/in/vinicius-de-santana-rodrigues-709570207/" target="_blank"
+                        class="btn-hero linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/viniciusprogr" target="_blank" class="btn-hero github"><i
+                            class="fab fa-github"></i> GitHub</a>
+                    <a href="https://api.whatsapp.com/send/?phone=5511958399826&text&type=phone_number&app_absent=0"
+                        target="_blank" class="btn-hero whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="image-wrapper">
+                    <div class="bg-shape"></div>
+                    <div class="profile-pic-modern">
+                        <img src="/IMG/imagem de perfil VV.jpg" alt="Foto de Vinícius Santana">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="container reveal">
+        <h2 class="section-title">Sobre Mim</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto;">
+            Sou um desenvolvedor apaixonado por resolver problemas complexos através do código.
+            Com domínio em tecnologias robustas como Java e Spring Boot, entrego aplicações seguras e de alta
+            performance.
+        </p>
+    </section>
+
+    <section id="habilidades" class="container reveal">
+        <h2 class="section-title">Minhas Especialidades</h2>
+        <div class="skills-grid">
+            <div class="skill-card"><i class="fab fa-java color-java"></i>
+                <h3>Java & Spring</h3>
+                <p>APIs RESTful.</p>
+            </div>
+            <div class="skill-card"><i class="fab fa-angular color-angular"></i>
+                <h3>Angular</h3>
+                <p>Interfaces dinâmicas.</p>
+            </div>
+            <div class="skill-card"><i class="fab fa-docker color-docker"></i>
+                <h3>Docker</h3>
+                <p>Containerização.</p>
+            </div>
+            <div class="skill-card"><i class="fab fa-wordpress color-wp"></i>
+                <h3>WordPress</h3>
+                <p>Portais modernos.</p>
+            </div>
+            <div class="skill-card"><i class="fas fa-code color-web"></i>
+                <h3>HTML5 & CSS3</h3>
+                <p>Layouts responsivos.</p>
+            </div>
+            <div class="skill-card"><i class="fas fa-database color-db"></i>
+                <h3>Bancos de Dados</h3>
+                <p>SQL & NoSQL.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="bg-light reveal">
+        <div class="container">
+            <h2 class="section-title">Projetos Recentes</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80')">
+                        </div>
+                        <div class="project-overlay"><a href="https://github.com/viniciusprogr/EstoqueMercadinhoBackEnd"
+                                class="btn-view">Ver Detalhes</a></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Back-and Mercadinho </h3>
+                        <p>Api com JPA, Lombock, SpringWeb, Validation e DevTools</p>
+                        <div class="tags"><span>Java</span><span>Spring Boot</span></div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1534723452862-4c874018d66d?w=600&q=80')">
+                        </div>
+                        <div class="project-overlay"><a href="#" class="btn-view">Ver Detalhes</a></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Front-and Mercadinho</h3>
+                        <p>de mercado usando conexões com a Api em SpringBoot</p>
+                        <div class="tags"><span>Angular</span><span>Docker</span></div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=600&q=80')">
+                        </div>
+                        <div class="project-overlay"><a href="https://github.com/viniciusprogr/AuthAPI"
+                                class="btn-view">Ver Detalhes</a></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Security Auth API</h3>
+                        <p>Autenticação robusta com JWT e Spring Security.</p>
+                        <div class="tags"><span>Java</span><span>SpringBoot</span></div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=600&q=80')">
+                        </div>
+                        <div class="project-overlay"><a href="https://github.com/viniciusprogr/AuthAPI"
+                                class="btn-view">Ver Detalhes</a></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Security Auth API</h3>
+                        <p>Autenticação robusta com JWT e Spring Security.</p>
+                        <div class="tags"><span>Java</span><span>SpringBoot</span></div>
+                    </div>
+                </div>
+
+                
+            </div>
+    </section>
+
+    <footer id="contato" class="reveal">
+        <div class="container">
+            <h2 style="color: white; margin-bottom: 20px;">Vamos conversar?</h2>
+            <p>vinicius@email.com</p>
+            <p style="margin-top: 10px;">&copy; 2024 Vinícius Santana.</p>
+        </div>
+    </footer>
+
+    <script>
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>
